@@ -1,0 +1,4 @@
+com\example\hospitalmanagement\service\DoctorServiceTest.class
+com\example\hospitalmanagement\service\DepartmentServiceTest.class
+com\example\hospitalmanagement\repository\DoctorRepositoryTest.class
+com\example\hospitalmanagement\repository\DepartmentRepositoryTest.class
